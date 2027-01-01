@@ -4,7 +4,7 @@ GEM
     base64 (0.3.0)
     bigdecimal (3.3.1)
     dotenvx (5.1.18-x86_64-linux)
-    esa (3.4.0)
+    esa (3.7.0)
       base64 (>= 0.2)
       faraday (>= 2.0.1, < 3.0)
       faraday-multipart
@@ -39,7 +39,7 @@ PLATFORMS
 
 DEPENDENCIES
   dotenvx (~> 5.1)
-  esa (~> 3.4)
+  esa (~> 3.7)
 
 BUNDLED WITH
    2.6.8

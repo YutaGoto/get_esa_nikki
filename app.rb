@@ -1,5 +1,8 @@
 require "esa"
 require 'date'
+require "dotenvx"
+
+Dotenvx.load
 
 class Hash
   def method_missing(m)
@@ -20,7 +23,7 @@ current_year = Date.today.year
 
 (1..12).each do |m|
   arr = []
-  puts m.to_s.rjust(2, '0')
+  puts "{m.to_s.rjust(2, '0')}月"
   File.open("./nikki/nikki#{m}.md", "w") do |f|
     (1..(Date.new(current_year, m, -1).day)).each do |d|
       puts d.to_s.rjust(2, '0')
